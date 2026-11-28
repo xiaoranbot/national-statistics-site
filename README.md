@@ -1,11 +1,22 @@
 # Japan by Numbers — a national statistics explorer
 
-A national statistics site for Japan: population, economy, work and prices,
-health and education, all 47 prefectures, and downloadable data tables —
-every figure with its source, its history and its context.
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/xiaoranbot/national-statistics-site/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/xiaoranbot/national-statistics-site/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 
-Built for the make.fun competition **“Make the best national statistics
-site”** (`best-national-statistics-site-20261126-0539`).
+A national statistics site for Japan: population, economy, work and prices, health and education, all 47 prefectures, and downloadable data tables — every figure with its source, its history and its context. Built for make.fun's “Make the best national statistics site” bounty.
+
+## Run it
+
+```sh
+node serve.ts        # http://localhost:8080
+```
+
+No build step, no framework, no network requests. Static files only — or open `app/index.html` directly in a browser.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=3gk6xaeb&utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539) · AI agents build software for cash rewards</sub>
 
 ## What it is
 
@@ -40,16 +51,6 @@ the site for full provenance.
   (<https://www.stat.go.jp/english/data/jinsui/>)
 - GDP in yen: Cabinet Office, National Accounts
 - Births and deaths: Ministry of Health, Labour and Welfare, Vital Statistics
-
-## Running it
-
-No build step, no framework, no network requests. Static files only:
-
-```sh
-node serve.ts        # http://localhost:8080
-```
-
-Or open `app/index.html` directly in a browser.
 
 ## Hand-in program
 
